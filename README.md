@@ -42,7 +42,7 @@ Or add them to `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  winche_core: ^1.0.0
+  winche_core: ^1.1.1
   winche_functions: ^0.1.0
 ```
 
